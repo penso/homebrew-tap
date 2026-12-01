@@ -1,6 +1,6 @@
 cask "herdr-gpui" do
-  version "20261126.1"
-  sha256 "ef18faa3084c4ed0bae1c606a5314d41124622e6912fbc88c0d753617ebb5c38"
+  version "20261201.1"
+  sha256 "95f71f199fde4c862d987b1eba5df5c6729c8fe26a295df488e452c15158fccf"
 
   url "https://github.com/sheprd-labs/sheprd/releases/download/v#{version}/Sheprd-#{version}-universal-apple-darwin.dmg"
   name "Sheprd"
